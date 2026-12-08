@@ -72,13 +72,21 @@ Multimodal Large Language Models have demonstrated exceptional performance in UI
 ## 🔥 Citation
 
 ```
-@misc{xiao2025efficientuicoder,
-      title={EfficientUICoder: Efficient MLLM-based UI Code Generation via Input and Output Token Compression}, 
-      author={Jingyu Xiao and Zhongyi Zhang and Yuxuan Wan and Yintong Huo and Yang Liu and Michael R. Lyu},
-      year={2025},
-      eprint={2509.12159},
-      archivePrefix={arXiv},
-      primaryClass={cs.SE},
-      url={https://arxiv.org/abs/2509.12159}, 
+@article{xiao2025efficientuicoder,
+   author = {Xiao, Jingyu and Zhang, Zhongyi and Wan, Yuxuan and Huo, Yintong and Liu, Yang and Lyu, Michael R.},
+   title = {EfficientUICoder: A Bidirectional Token Compression Framework for Efficient MLLM-Based UI Code Generation},
+   year = {2026},
+   issue_date = {July 2026},
+   publisher = {Association for Computing Machinery},
+   address = {New York, NY, USA},
+   volume = {3},
+   number = {FSE},
+   url = {https://doi.org/10.1145/3808114},
+   doi = {10.1145/3808114},
+   journal = {Proc. ACM Softw. Eng.},
+   month = jun,
+   articleno = {FSE107},
+   numpages = {23},
+   keywords = {Multi-modal Large Language Model, Code Generation, Token Compression, Web Development}
 }
 ```
